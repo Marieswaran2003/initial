@@ -57,7 +57,7 @@ scp /home/student/systemc-timer/* root@serverb:~/
 
 #Booting Menu
 echo "Lab Script"
-lab start rootpw-recover
+cd && lab start rootpw-recover
 
 echo "Hostname Updated"
 ssh root@serverb.lab.example.com 'hostnamectl set-hostname localhost'
