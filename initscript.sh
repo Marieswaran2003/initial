@@ -53,7 +53,7 @@ EOF
 
 #Clone a Repository
 git clone https://github.com/Marieswaran2003/systemc-timer
-scp ~/systemc-timer/lookup-1.0-1.el10.noarch.rpm root@serverb:~/
+scp /home/student/systemc-timer/* root@serverb:~/
 
 #Booting Menu
 echo "Lab Script"
