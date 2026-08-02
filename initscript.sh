@@ -66,6 +66,7 @@ ssh root@serverb 'nmcli con mod "Wired connection 1" ipv4.addresses 172.25.250.3
 ssh root@serverb 'nmcli con mod "Wired connection 1" ipv4.gateway 172.25.250.254'
 ssh root@serverb 'nmcli con mod "Wired connection 1" ipv4.method manual'
 ssh root@serverb 'nmcli con up "Wired connection 1"'
+ssh root@serverb 'reboot'
 
 echo "Servera Updation"
 echo "Creating 1GB partition on servera..."
